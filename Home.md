@@ -7,9 +7,9 @@ przyklad:
     trigger:
         send json "broadcast||ttp:by %player%" to all players</code>
 wysyla wiadomosc json do gracza(graczy)
-**Wymagania: 
+Wymagania: 
 * Skript 2.2
-* json script (https://www.spigotmc.org/resources/json-sk.8851/)**
+* json script (https://www.spigotmc.org/resources/json-sk.8851/)
 
 <code>(reload|rl) script %string%</code>
 przyklad:
@@ -17,8 +17,8 @@ przyklad:
     trigger:
         reload script "%script%"</code>
 przeladowuje dany skrypt
-**Wymagania: 
-* Skript**
+Wymagania: 
+* Skript
 
 <code>(dye|colo[u]r) armo[u]r of %entity% %color%</code>
 przyklad:
@@ -27,8 +27,8 @@ przyklad:
         equip player with all leather armour
         colour armour of player red</code>
 kolorowuje zbroje jakiegos moba (cala zbroje)
-**Wymagania: 
-* Skript**
+Wymagania: 
+* Skript
 
 <code>kill %entity% by void</code>
 przyklad:
@@ -37,8 +37,8 @@ przyklad:
         kill attacker by void
         cancel event</code>
 zabija moba poprzez otchlan
-**Wymagania: 
-* Skript**
+Wymagania: 
+* Skript
 
 # Wyrazenia
 <code>cookiesk version</code>
